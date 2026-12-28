@@ -1,4 +1,4 @@
-[![Actions Status](https://github.com/karupanerura/Test-SharedObject/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Test-SharedObject/actions) [![Coverage Status](https://img.shields.io/coveralls/karupanerura/Test-SharedObject/master.svg)](https://coveralls.io/r/karupanerura/Test-SharedObject?branch=master)
+[![Actions Status](https://github.com/karupanerura/Test-SharedObject/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Test-SharedObject/actions)
 # NAME
 
 Test::SharedObject - Data sharing in multi process.
